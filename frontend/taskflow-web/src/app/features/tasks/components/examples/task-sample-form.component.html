@@ -1,0 +1,14 @@
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <label for="task-sample-title">Title</label>
+  <input id="task-sample-title" type="text" formControlName="title" />
+
+  <label for="task-sample-category">Category</label>
+  <select id="task-sample-category" formControlName="categoryId">
+    <option value="" disabled>Select a category</option>
+    @for (category of categories; track category.id) {
+      <option [value]="category.id">{{ category.name }}</option>
+    }
+  </select>
+
+  <button type="submit">Create sample task</button>
+</form>

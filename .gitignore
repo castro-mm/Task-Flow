@@ -1,0 +1,23 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+packages/
+
+# Node / Angular
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+*.log
+.env
+.env.*
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.swp
